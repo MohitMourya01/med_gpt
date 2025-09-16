@@ -770,10 +770,6 @@ class MedicalAgent:
                         📋 Recent Orders (Last 10):
                         {orders_text}
                         
-                        💡 Admin Commands:
-                        • View specific order: "Show order [ORDER_ID]"
-                        • Filter by status: "Show pending orders"
-                        • Filter by user: "Show orders for [email]"
                         
                         What would you like to check next?
                         """
